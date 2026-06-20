@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大学英语二复习</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">COLLEGE ENGLISH II</p>
+      <h1>早上好</h1>
+    </div>
+    <button id="homeButton" class="text-button" type="button">返回首页</button>
+  </header>
+
+  <main class="app-shell">
+    <section id="homeView" class="view active">
+      <div class="home-layout">
+        <section class="intro-panel">
+          <p class="section-kicker">keep going</p>
+          <h2>大学英语二</h2>
+          <p>围绕课文精读与课后练习复习。先读懂，再练准；每一课都可以按自己的节奏反复回看。</p>
+          <div class="action-row">
+            <button id="startReadingButton" class="primary-btn" type="button">开始复习</button>
+            <button id="startPracticeButton" class="secondary-btn" type="button">开始练习</button>
+          </div>
+        </section>
+      </div>
+      <section class="feature-grid" aria-label="复习内容">
+        <button class="feature-card go-reading" type="button"><span class="feature-icon">Aa</span><strong>课文原文</strong><small>英汉对照，逐段显示翻译</small></button>
+        <button class="feature-card go-fill" type="button"><span class="feature-icon">01</span><strong>选词填空</strong><small>课后词汇练习与即时反馈</small></button>
+        <button class="feature-card go-translation" type="button"><span class="feature-icon">中</span><strong>翻译练习</strong><small>完成后查看参考译文</small></button>
+      </section>
+    </section>
+
+    <section id="readingView" class="view">
+      <div class="page-heading">
+        <div><p class="section-kicker">TEXTBOOK READING</p><h2>课文原文</h2></div>
+        <label class="unit-select">选择单元 <select id="readingUnit"></select></label>
+      </div>
+      <section id="articlePanel" class="content-panel"></section>
+    </section>
+
+    <section id="practiceView" class="view">
+      <div class="page-heading">
+        <div><p class="section-kicker">AFTER-CLASS EXERCISES</p><h2>课后题</h2></div>
+        <label class="unit-select">选择单元 <select id="practiceUnit"></select></label>
+      </div>
+      <div class="practice-tabs" role="tablist">
+        <button class="tab-button active" data-tab="fill" type="button">选词填空</button>
+        <button class="tab-button" data-tab="translation" type="button">翻译题</button>
+      </div>
+      <section id="fillPanel" class="content-panel exercise-panel"></section>
+      <section id="translationPanel" class="content-panel exercise-panel hidden"></section>
+    </section>
+  </main>
+  <footer class="site-footer">由藻上豪整理制作</footer>
+
+  <template id="emptyTemplate"><div class="empty-state">这一单元的内容还在整理中。</div></template>
+  <script src="content.js"></script>
+  <script src="unit5.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
